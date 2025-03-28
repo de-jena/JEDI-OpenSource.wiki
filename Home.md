@@ -1,18 +1,20 @@
 Welcome to the JEDI-OpenSource wiki!
 
-Vorlage Meeting Minutes:
+# Meetings
+
+##Vorlage Meeting Minutes:
 
 Datum: 
 Uhrzeit: 
 Ort / Online-Link: 
 Protokollführer:in:
 
-# Teilnehmende
+### Teilnehmende
 
-# Agenda
+### Agenda
 
-# Beschlüsse und To-Dos
+### Beschlüsse und To-Dos
 
-# Nächste Schritte und offene Punkte
+### Nächste Schritte und offene Punkte
 
-# Nächstes Meeting
+### Nächstes Meeting
