@@ -1,5 +1,5 @@
 
-#Vorlage Meeting Minutes:
+# Vorlage Meeting Minutes:
 
 Datum: 
 Uhrzeit: 
